@@ -1,0 +1,18 @@
+# Day 1: Student Database Manager
+
+A simple Python + SQLite project to manage student records.
+
+## Features
+- Add new students
+- View all students
+- Update student course
+- Delete student records
+
+## How to Run
+1. Install Python 3
+2. Run: `python student_manager.py`
+3. Use the menu to interact with the database
+
+
+## Example Output
+(1, 'SANYA', 40, 'BTECH')
